@@ -4,7 +4,7 @@
 
 ## Student Details
 
-**Name of the team on GitHub Classroom:**
+**Name of the team on GitHub Classroom: B1**
 
 **Team Member Contributions:**
 
@@ -12,41 +12,41 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |152894|
+| **Name:**                                                                                          |Ethan Olowo|
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I worked on implementing the LSTM model for forecasting, including hyperparameter tuning. I compared the LSTM results with SARIMA and HW forecasts using evaluation metrics like RMSE and bias. I also analyzed the trends and slopes of the forecasts to better understand the behavior they predicted over time. This task helped me understand how to build and train LSTM models for time series forecasting, and interpret the models results. I learned the importance of hyperparameter tuning to improve model performance and how to evaluate models using statistical metrics.|
 
 **Member 2**
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |148445|
+| **Name:**                                                                                          |Kipng'etich Gideon|
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I worked on implementing the Holt-Winters (HW) forecasting model. I applied the HW method to forecast the next 63 business days and saved the results for further analysis. I also visualized the forecasts to ensure they aligned with the observed trends in the data. I learned how to apply the Holt-Winters method for time series forecasting, including how to model seasonality and trends. This task also helped me understand the importance of visualizing forecasts to interpret the results effectively.|
 
 **Member 3**
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |152613|
+| **Name:**                                                                                          |Abdalla Hafsa Fuad|
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I worked on the SARIMA model for forecasting and compared its results with the Holt-Winters model. I configured the SARIMA parameters(based on what we had in class and in the previous notebooks), generated forecasts for the next 63 business days, and visualized the results alongside the HW forecasts to analyze their differences.I learned how to configure and apply SARIMA models, including setting seasonal and non-seasonal parameters. Additionally, I gained insights into the strengths and weaknesses of SARIMA compared to Holt-Winters.|
 
 **Member 4**
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |137694|
+| **Name:**                                                                                          |Alvin Michael Ogola|
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I created the Power BI report and dashboard for the project. I imported the forecasted data into Power BI, designed visualizations such as line charts and tables for the predictions and bar charts and tables for the error metrics, ensuring the results were presented in a clear and interpretable manner. I practiced using Power BI to create effective visualizations and dashboards. This included designing charts that clearly communicate forecast results and creating a dashboard to support decision-making. I also gained a better appreciation for the importance of presenting data in a way that is accessible to non-technical stakeholders, and this helped me revise for the visualization section for the CAT.|
 
 **Member 5**
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    |152970|
+| **Name:**                                                                                          |Tevin Njaule|
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I was responsible for loading the dataset and cleaning it. I ensured the data was properly formatted, handled missing values, and normalized column names. Through this process, I learned the importance of data preprocessing in time series analysis, including handling missing values and ensuring data consistency. I also gained experience in preparing datasets for forecasting models. I then verified the data integrity and saved the cleaned dataset for further analysis. Additionally, I attempted to explore the use of a GPU for training the LSTM model. I followed the steps required to enable GPU acceleration from the previous labs and compared however there were quite a few errors as I was using an AMD GPU instead of an NVIDIA GPU. I tried  DirectML on windows (the dedicated tensorflow plugin) but it did not work, it only detected the GPU. From attempting to implement this I learned more about GPU acceleration and the differences in implementation depending on the GPU manufacturer.|
 
 ## Scenario
 
@@ -128,7 +128,7 @@ For all the three levels, submit the link to a short video (not more than 4 minu
 
 | **Key**                | **Value** |
 |:-----------------------|:----------|
-| **Link to the video:** |           |
+| **Link to the video:** |[Google Drive Link](https://drive.google.com/file/d/124tja1jysO1MEYwxgrP3D9Ff2JovMd0H/view?usp=drive_link)|
 
 
 ## Grading Approach
